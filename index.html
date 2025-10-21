@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIDAMED - Aluguel de Equipamentos Hospitalares</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+Pro:wght@400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center z-0" style="background-image: url('https://i.postimg.cc/6q2RvfXV/Whats-App-Image-2025-10-13-at-20-53-18.jpg');"></div>
+        <div class="absolute inset-0 bg-blue-900 bg-opacity-80 z-10"></div>
+        <div class="container mx-auto px-4 relative z-20 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                Aluguel de Equipamentos Hospitalares com Conforto e Segurança
+            </h1>
+            <p class="text-xl text-white max-w-3xl mx-auto mb-8">
+                Soluções práticas e seguras para o cuidado de pacientes em ambientes hospitalares ou domiciliares.
+            </p>
+</div>
+    </section>
+<!-- Sobre a VIDAMED -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-8">Sobre a Vidamed</h2>
+            <p class="text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed mb-12">
+                A VIDAMED é especializada no aluguel de equipamentos hospitalares de alta qualidade, oferecendo soluções que unem segurança, praticidade e conforto.
+                Nosso compromisso é garantir que pacientes e familiares recebam atendimento humanizado e equipamentos em perfeito estado, sempre com agilidade e suporte técnico especializado.
+            </p>
+<!-- Mini-banners -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                <div class="bg-blue-50 rounded-lg p-6 border border-blue-100 flex flex-col items-center text-center">
+                    <div class="text-3xl font-bold text-blue-900 mb-2">+10</div>
+                    <div class="text-blue-800 font-medium">anos de experiência</div>
+                </div>
+                <div class="bg-cyan-50 rounded-lg p-6 border border-cyan-100 flex flex-col items-center text-center">
+                    <div class="text-3xl font-bold text-cyan-700 mb-2">24h</div>
+                    <div class="text-cyan-600 font-medium">Entrega em até 24h</div>
+                </div>
+                <div class="bg-blue-50 rounded-lg p-6 border border-blue-100 flex flex-col items-center text-center">
+                    <div class="text-3xl font-bold text-blue-900 mb-2">ANVISA</div>
+                    <div class="text-blue-800 font-medium">Equipamentos certificados</div>
+                </div>
+                <div class="bg-cyan-50 rounded-lg p-6 border border-cyan-100 flex flex-col items-center text-center">
+                    <div class="text-3xl font-bold text-cyan-700 mb-2">Domiciliar</div>
+                    <div class="text-cyan-600 font-medium">Atendimento hospitalar</div>
+                </div>
+            </div>
+</div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Por que escolher a Vidamed?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="truck" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-3">Entrega ágil e segura</h3>
+                    <p class="text-gray-600">Realizamos entregas em até 24h para toda a região.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="check-circle" class="text-cyan-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-3">Equipamentos certificados</h3>
+                    <p class="text-gray-600">Todos os itens são higienizados e aprovados pela ANVISA.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="tool" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-3">Suporte técnico especializado</h3>
+                    <p class="text-gray-600">Assistência completa durante todo o período de locação.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 flex flex-col items-center">
+                    <div class="w-16 h-16 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="calendar" class="text-cyan-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-blue-900 mb-3">Planos flexíveis</h3>
+                    <p class="text-gray-600">Opções de aluguel diário, semanal ou mensal conforme a necessidade.</p>
+                </div>
+            </div>
+        </div>
+<!-- Nossos Produtos -->
+    <section id="produtos" class="py-20 bg-gray-50">
+<div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Nossos Produtos</h2>
+<div class="relative">
+                <!-- Carrossel Container -->
+                <div class="overflow-hidden">
+                    <div class="flex transition-transform duration-500 ease-in-out" id="productsCarousel">
+                        <!-- Produto 1 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/2yPc0D3S/Whats-App-Image-2025-10-21-at-13-19-30.jpg" alt="Camas Hospitalares" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Camas Hospitalares – Três Movimentos</h3>
+                                    <p class="text-gray-700 mb-4">Cama hospitalar regulável de três movimentos, projetada para conforto e praticidade no cuidado diário.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Comprimento do leito: 1,90m</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Largura interna: 0,90m</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Altura: 0,68m</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Estrutura metálica com pintura epóxi e rodízios com travas.</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 2 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/ZK7zxtK3/Whats-App-Image-2025-10-21-at-13-19-32-1.jpg" alt="Cadeiras de Rodas" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Cadeiras de Rodas – Simples / Prática / Prática com Elevação</h3>
+                                    <p class="text-gray-700 mb-4">Cadeiras leves e resistentes, com opções para diferentes necessidades e níveis de conforto.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Modelos: Simples, Prática e Prática com Elevação</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Suporte de peso: até 100 kg</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Assento: 40 cm a 44 cm com almofada</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Estrutura tubular dobrável em X</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Apoio de pés e braços fixos ou escamoteáveis</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Pneus maciços, infláveis ou antifuro</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 3 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/nhXbdRCg/Whats-App-Image-2025-10-21-at-13-19-30-1.jpg" alt="Andador de Alumínio" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Andador de Alumínio</h3>
+                                    <p class="text-gray-700 mb-4">Andador leve e resistente, projetado em alumínio anodizado para maior estabilidade.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Estrutura em alumínio anodizado</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Suporta até 130 kg</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Altura ajustável</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Ponteiras antiderrapantes</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 4 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://images.tcdn.com.br/img/img_prod/1125779/par_de_muletas_axilares_universal_em_aluminio_ate_65_kg_d7_dellamed_2_unidades_1214_4_849f1873fcfa6d3216577b53381ffd4e.jpg" alt="Muletas de Alumínio" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Muletas de Alumínio</h3>
+                                    <p class="text-gray-700 mb-4">Muletas de alumínio leves e duráveis, ideais para reabilitação e apoio em deslocamentos.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Material: alumínio anodizado</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Ajuste de altura: múltiplos níveis</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Ponteiras em borracha antiderrapante</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Peso máximo: até 130 kg</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 5 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/htXWCyf5/Whats-App-Image-2025-10-21-at-13-19-30-2.jpg" alt="Colchões Pneumáticos" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Colchões Pneumáticos</h3>
+                                    <p class="text-gray-700 mb-4">Colchão pneumático terapêutico para prevenção e tratamento de lesões por pressão.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Sistema de alternância de ar contínuo</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Compressor silencioso</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Uso hospitalar e domiciliar</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Material em PVC médico</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Capacidade: até 130 kg</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 6 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/ZK7zxtKp/Whats-App-Image-2025-10-21-at-13-19-32-2.jpg" alt="Cadeiras de Banho" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Cadeiras de Banho</h3>
+                                    <p class="text-gray-700 mb-4">Cadeira de banho ergonômica, segura e confortável, com aparadeira e rodízios.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Estrutura tubular com pintura epóxi</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Assento sanitário com coletor removível</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Rodízios com travas de segurança</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Apoios anatômicos para braços e pés</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 7 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/kg23j1BY/Whats-App-Image-2025-10-21-at-13-19-30-3.jpg" alt="Poltronas Elétricas" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Poltronas Elétricas</h3>
+                                    <p class="text-gray-700 mb-4">Poltrona reclinável elétrica para repouso, recuperação pós-operatória e amamentação.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Sistema elétrico de inclinação</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Estrutura reforçada e estofamento de alto conforto</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Indicada para pós-operatórios de abdominoplastia</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Revestimento lavável</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+
+                        <!-- Produto 8 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 px-2">
+                            <div class="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-xl h-full">
+                                <img src="https://i.postimg.cc/TY7vJMYn/Whats-App-Image-2025-10-21-at-13-19-32-3.jpg" alt="Concentradores de Oxigênio" class="w-full h-64 object-cover">
+                                <div class="p-6 flex flex-col items-center text-center">
+                                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Concentradores de Oxigênio (Mercury 5LPM e Philips Respironics Everflo 5LPM)</h3>
+                                    <p class="text-gray-700 mb-4">Equipamentos para oxigenoterapia contínua, silenciosos e de alta eficiência.</p>
+                                    <ul class="mb-6 space-y-2 text-center">
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Vazão nominal: 5LPM</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Modelos: Mercury (com nebulização) e Philips EverFlo</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Painel com botões simples e indicadores de alarme</li>
+                                        <li class="flex items-center justify-center"><span class="text-cyan-500 mr-2">•</span>Silencioso e leve</li>
+                                    </ul>
+                                    <a href="https://wa.me/5562982418584" target="_blank" class="bg-cyan-500 hover:bg-cyan-600 text-white font-semibold py-2 px-6 rounded-lg transition-colors duration-300 inline-block mt-auto">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação -->
+                <button id="prevBtn" class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-cyan-500 text-white p-3 rounded-full shadow-lg hover:bg-cyan-600 transition-colors duration-300 z-10 -ml-4 md:-ml-6">
+                    <i data-feather="chevron-left" class="w-6 h-6"></i>
+                </button>
+                <button id="nextBtn" class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-cyan-500 text-white p-3 rounded-full shadow-lg hover:bg-cyan-600 transition-colors duration-300 z-10 -mr-4 md:-mr-6">
+                    <i data-feather="chevron-right" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Vídeo Institucional -->
+    <section id="video" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Conheça a Vidamed em Ação</h2>
+<div class="max-w-4xl mx-auto">
+                <div class="relative pb-[56.25%] h-0 rounded-xl overflow-hidden shadow-lg">
+                    <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <p class="text-gray-700 text-center mt-6 max-w-3xl mx-auto">
+                    Assista ao nosso vídeo e conheça como a Vidamed leva qualidade, segurança e conforto para centenas de famílias por meio do aluguel de equipamentos hospitalares modernos e confiáveis.
+                </p>
+            </div>
+        </div>
+    </section>
+<!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-gray-100">
+<div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Depoimentos de Clientes</h2>
+<div class="relative max-w-6xl mx-auto">
+                <!-- Carrossel Container -->
+                <div class="overflow-hidden">
+                    <div class="flex transition-transform duration-500 ease-in-out" id="testimonialsCarousel">
+                        <!-- Depoimento 1 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/1" alt="Maria Silva" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"A Vidamed nos proporcionou equipamentos de excelente qualidade com um atendimento excepcional. Recomendo a todos que buscam soluções confiáveis para cuidados hospitalares."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Maria Silva</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 2 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/2" alt="João Santos" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Excelente atendimento e equipamentos em perfeito estado. Recomendo a todos!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">João Santos</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 3 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/3" alt="Ana Costa" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço rápido e profissional. Os equipamentos chegaram no prazo e em perfeitas condições."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Ana Costa</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 4 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/4" alt="Carlos Oliveira" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Atendimento humanizado e equipamentos de alta qualidade. Muito satisfeito com o serviço."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Carlos Oliveira</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 5 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/5" alt="Fernanda Lima" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"A equipe da Vidamed é extremamente atenciosa e competente. Recomendo muito!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Fernanda Lima</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 6 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/6" alt="Ricardo Pereira" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Processo de locação simples e rápido. Equipamentos novos e bem conservados."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Ricardo Pereira</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 7 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/7" alt="Juliana Mendes" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço excelente, entrega pontual e equipe muito prestativa. Parabéns!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Juliana Mendes</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 8 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/8" alt="Pedro Rocha" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Qualidade e confiança em cada detalhe. A Vidamed superou minhas expectativas."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Pedro Rocha</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 9 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/9" alt="Mariana Alves" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Atendimento impecável e equipamentos de primeira qualidade. Recomendo a todos."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Mariana Alves</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 10 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/10" alt="Thiago Barbosa" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço confiável e profissionais muito atenciosos. Experiência excelente."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Thiago Barbosa</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 11 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/11" alt="Beatriz Freitas" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Aluguel fácil e equipamentos em ótimo estado. Atendimento nota 10!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Beatriz Freitas</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 12 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/12" alt="Lucas Gomes" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Empresa séria e comprometida com o bem-estar dos pacientes. Recomendo!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Lucas Gomes</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 13 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/13" alt="Rafael Nunes" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Processo simples e equipe muito prestativa. Equipamentos novos e limpos."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Rafael Nunes</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 14 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/14" alt="Patrícia Duarte" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço de excelência e equipamentos de alta qualidade. Muito satisfeita!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Patrícia Duarte</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 15 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/15" alt="Daniel Moreira" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Atendimento humanizado e equipamentos em perfeito estado. Recomendo muito!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Daniel Moreira</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 16 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/16" alt="Cláudia Ramos" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço rápido e profissionais muito atenciosos. Experiência excelente."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Cláudia Ramos</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 17 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/17" alt="Eduardo Tavares" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Qualidade e confiança em cada detalhe. A Vidamed superou minhas expectativas."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Eduardo Tavares</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 18 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/18" alt="Vanessa Lopes" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Atendimento impecável e equipamentos de primeira qualidade. Recomendo a todos."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Vanessa Lopes</h4>
+                                <p class="text-cyan-500 text-sm">Familiar de paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 19 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/19" alt="Gabriel Almeida" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Serviço confiável e profissionais muito atenciosos. Experiência excelente."</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Gabriel Almeida</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 20 -->
+                        <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4">
+                            <div class="bg-white rounded-xl shadow-md p-6 text-center h-full flex flex-col items-center">
+                                <div class="flex justify-center mb-4">
+                                    <img src="http://static.photos/people/1200x630/20" alt="Camila Andrade" class="w-20 h-20 rounded-full object-cover border-4 border-cyan-500">
+                                </div>
+                                <p class="text-gray-700 text-sm italic mb-4">"Empresa séria e comprometida com o bem-estar dos pacientes. Recomendo!"</p>
+                                <h4 class="text-lg font-semibold text-blue-900">Camila Andrade</h4>
+                                <p class="text-cyan-500 text-sm">Paciente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Botões de Navegação -->
+                <button id="prevTestimonialBtn" class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-cyan-500 text-white p-2 rounded-full shadow-lg hover:bg-cyan-600 transition-colors duration-300 z-10 -ml-4 md:-ml-6">
+                    <i data-feather="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button id="nextTestimonialBtn" class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-cyan-500 text-white p-2 rounded-full shadow-lg hover:bg-cyan-600 transition-colors duration-300 z-10 -mr-4 md:-mr-6">
+                    <i data-feather="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Certificações e Parcerias -->
+    <section id="parcerias" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Nossas Parcerias e Certificações</h2>
+<div class="overflow-hidden">
+                <div class="flex animate-marquee whitespace-nowrap justify-center">
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/1" alt="Philips" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/2" alt="Dellamed" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/3" alt="Ortobras" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/4" alt="ANVISA" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/5" alt="Hospital Sírio-Libanês" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/6" alt="Unimed" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/1" alt="Philips" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/2" alt="Dellamed" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/3" alt="Ortobras" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div class="flex items-center justify-center mx-8">
+                        <img src="http://static.photos/abstract/320x240/4" alt="ANVISA" class="h-16 opacity-70 hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- FAQ -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 text-center mb-16">Perguntas Frequentes</h2>
+<div class="max-w-4xl mx-auto">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-xl shadow-md mb-4">
+                    <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold text-blue-900">Como funciona o aluguel de equipamentos hospitalares?</h3>
+                        <i data-feather="chevron-down" class="text-cyan-500"></i>
+                    </button>
+                    <div class="px-6 pb-6 hidden text-center">
+                        <p class="text-gray-600">
+                            O processo é simples: o cliente escolhe o equipamento, define o período de locação e nós realizamos a entrega, instalação e retirada no local desejado.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-xl shadow-md mb-4">
+                    <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold text-blue-900">A Vidamed realiza entregas em domicílio?</h3>
+                        <i data-feather="chevron-down" class="text-cyan-500"></i>
+                    </button>
+                    <div class="px-6 pb-6 hidden text-center">
+                        <p class="text-gray-600">
+                            Sim, realizamos entregas rápidas em domicílio, clínicas e hospitais com equipe própria.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-xl shadow-md mb-4">
+                    <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold text-blue-900">Os equipamentos são novos e higienizados?</h3>
+                        <i data-feather="chevron-down" class="text-cyan-500"></i>
+                    </button>
+                    <div class="px-6 pb-6 hidden text-center">
+                        <p class="text-gray-600">
+                            Todos os equipamentos passam por rigoroso processo de higienização e manutenção preventiva.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-xl shadow-md mb-4">
+                    <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold text-blue-900">Qual o prazo mínimo de locação?</h3>
+                        <i data-feather="chevron-down" class="text-cyan-500"></i>
+                    </button>
+                    <div class="px-6 pb-6 hidden text-center">
+                        <p class="text-gray-600">
+                            Trabalhamos com períodos diários, semanais e mensais, de acordo com a necessidade do cliente.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-xl shadow-md mb-4">
+                    <button class="w-full flex justify-between items-center p-6 text-left" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold text-blue-900">A Vidamed oferece suporte técnico?</h3>
+                        <i data-feather="chevron-down" class="text-cyan-500"></i>
+                    </button>
+                    <div class="px-6 pb-6 hidden text-center">
+                        <p class="text-gray-600">
+                            Sim, nosso suporte está disponível 7 dias por semana para garantir total segurança e funcionamento dos equipamentos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Fale Conosco -->
+    <section id="contato" class="py-20 bg-blue-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Fale Conosco</h2>
+            <p class="text-xl text-white max-w-2xl mx-auto mb-10">
+                Entre em contato com nossa equipe pelo WhatsApp ou Instagram para saber mais sobre os serviços, condições de locação e agendamento de entrega.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="https://wa.me/5562982418584" target="_blank" class="flex items-center bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300">
+                    <i data-feather="message-circle" class="mr-2"></i>
+                    WhatsApp
+                </a>
+                <a href="https://www.instagram.com/vidamed.br/" target="_blank" class="flex items-center bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-300">
+                    <i data-feather="instagram" class="mr-2"></i>
+                    Instagram
+                </a>
+            </div>
+</div>
+    </section>
+
+    <custom-footer></custom-footer>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // FAQ Toggle Function
+        function toggleFAQ(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.setAttribute('data-feather', 'chevron-up');
+            } else {
+                content.classList.add('hidden');
+                icon.setAttribute('data-feather', 'chevron-down');
+            }
+            feather.replace();
+        }
+    </script>
+    <script>feather.replace();</script>
+<script src="https://deepsite.hf.co/deepsite-badge.js"></script>
+</body>
+</html>
